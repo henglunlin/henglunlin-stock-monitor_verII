@@ -1,13 +1,13 @@
 {
-  "computed_date": "2026-12-16",
-  "target_date": "2026-12-16",
-  "generated_at": "2026-12-16 12:24:42",
+  "computed_date": "2026-12-17",
+  "target_date": "2026-12-17",
+  "generated_at": "2026-12-17 03:31:16",
   "symbol_count": 199,
   "levels": {
     "00981A.TW": {
       "short": null,
       "mid": {
-        "breakout_price": 19.59,
+        "breakout_price": 18.98,
         "anchor1_date": "2026-12-04",
         "anchor2_date": "2026-12-10",
         "anchor1_high": 24.49,
@@ -15,7 +15,7 @@
         "tier_label": "中短期"
       },
       "long": {
-        "breakout_price": 22.77,
+        "breakout_price": 22.55,
         "anchor1_date": "2026-10-07",
         "anchor2_date": "2026-12-04",
         "anchor1_high": 32.88,
@@ -26,7 +26,7 @@
     "1303.TW": {
       "short": null,
       "mid": {
-        "breakout_price": 227.5,
+        "breakout_price": 221.0,
         "anchor1_date": "2026-12-04",
         "anchor2_date": "2026-12-10",
         "anchor1_high": 279.5,
@@ -34,31 +34,31 @@
         "tier_label": "中短期"
       },
       "long": {
-        "breakout_price": 293.92,
-        "anchor1_date": "2026-10-14",
-        "anchor2_date": "2026-11-12",
-        "anchor1_high": 350.5,
-        "anchor2_high": 325.5,
+        "breakout_price": 253.62,
+        "anchor1_date": "2026-11-12",
+        "anchor2_date": "2026-12-04",
+        "anchor1_high": 325.5,
+        "anchor2_high": 279.5,
         "tier_label": "中長期"
       }
     },
     "1528.TW": {
       "short": null,
-      "mid": {
-        "breakout_price": 19.72,
+      "mid": null,
+      "long": {
+        "breakout_price": 19.25,
         "anchor1_date": "2026-11-12",
         "anchor2_date": "2026-12-10",
         "anchor1_high": 31.0,
         "anchor2_high": 21.6,
-        "tier_label": "中短期"
-      },
-      "long": null
+        "tier_label": "中長期"
+      }
     },
     "1536.TW": {
       "short": null,
       "mid": null,
       "long": {
-        "breakout_price": 36.23,
+        "breakout_price": 35.94,
         "anchor1_date": "2026-10-28",
         "anchor2_date": "2026-12-10",
         "anchor1_high": 46.45,
@@ -69,7 +69,7 @@
     "1560.TW": {
       "short": null,
       "mid": {
-        "breakout_price": 717.0,
+        "breakout_price": 709.25,
         "anchor1_date": "2026-12-04",
         "anchor2_date": "2026-12-10",
         "anchor1_high": 779.0,
@@ -77,7 +77,7 @@
         "tier_label": "中短期"
       },
       "long": {
-        "breakout_price": 724.17,
+        "breakout_price": 717.32,
         "anchor1_date": "2026-10-05",
         "anchor2_date": "2026-12-04",
         "anchor1_high": 1060.0,
@@ -88,7 +88,7 @@
     "1582.TW": {
       "short": null,
       "mid": {
-        "breakout_price": 59.03,
+        "breakout_price": 58.47,
         "anchor1_date": "2026-12-02",
         "anchor2_date": "2026-12-10",
         "anchor1_high": 64.7,
@@ -96,7 +96,7 @@
         "tier_label": "中短期"
       },
       "long": {
-        "breakout_price": 61.4,
+        "breakout_price": 61.07,
         "anchor1_date": "2026-10-22",
         "anchor2_date": "2026-12-02",
         "anchor1_high": 73.6,
@@ -108,10 +108,10 @@
       "short": null,
       "mid": null,
       "long": {
-        "breakout_price": 999.92,
-        "anchor1_date": "2026-09-07",
+        "breakout_price": 995.97,
+        "anchor1_date": "2026-09-08",
         "anchor2_date": "2026-12-10",
-        "anchor1_high": 1420.0,
+        "anchor1_high": 1385.0,
         "anchor2_high": 1025.0,
         "tier_label": "中長期"
       }
@@ -120,7 +120,7 @@
       "short": null,
       "mid": null,
       "long": {
-        "breakout_price": 116.87,
+        "breakout_price": 115.84,
         "anchor1_date": "2026-10-28",
         "anchor2_date": "2026-12-10",
         "anchor1_high": 153.0,
@@ -131,7 +131,7 @@
     "1605.TW": {
       "short": null,
       "mid": {
-        "breakout_price": 28.28,
+        "breakout_price": 27.97,
         "anchor1_date": "2026-12-02",
         "anchor2_date": "2026-12-10",
         "anchor1_high": 31.45,
@@ -139,7 +139,7 @@
         "tier_label": "中短期"
       },
       "long": {
-        "breakout_price": 28.47,
+        "breakout_price": 28.17,
         "anchor1_date": "2026-11-02",
         "anchor2_date": "2026-12-02",
         "anchor1_high": 38.0,
@@ -150,7 +150,7 @@
     "1717.TW": {
       "short": null,
       "mid": {
-        "breakout_price": 49.0,
+        "breakout_price": 48.05,
         "anchor1_date": "2026-12-04",
         "anchor2_date": "2026-12-10",
         "anchor1_high": 56.6,
@@ -158,7 +158,7 @@
         "tier_label": "中短期"
       },
       "long": {
-        "breakout_price": 52.35,
+        "breakout_price": 51.8,
         "anchor1_date": "2026-10-14",
         "anchor2_date": "2026-12-02",
         "anchor1_high": 76.2,
@@ -168,7 +168,14 @@
     },
     "1802.TW": {
       "short": null,
-      "mid": null,
+      "mid": {
+        "breakout_price": 59.21,
+        "anchor1_date": "2026-11-13",
+        "anchor2_date": "2026-12-14",
+        "anchor1_high": 89.5,
+        "anchor2_high": 63.0,
+        "tier_label": "中短期"
+      },
       "long": null
     },
     "1815.TWO": {
@@ -194,7 +201,7 @@
       "short": null,
       "mid": null,
       "long": {
-        "breakout_price": 332.48,
+        "breakout_price": 331.73,
         "anchor1_date": "2026-09-09",
         "anchor2_date": "2026-12-10",
         "anchor1_high": 381.5,
@@ -206,18 +213,18 @@
       "short": null,
       "mid": null,
       "long": {
-        "breakout_price": 93.06,
-        "anchor1_date": "2026-10-28",
-        "anchor2_date": "2026-12-10",
-        "anchor1_high": 152.0,
-        "anchor2_high": 99.8,
+        "breakout_price": 98.0,
+        "anchor1_date": "2026-10-05",
+        "anchor2_date": "2026-10-28",
+        "anchor1_high": 173.0,
+        "anchor2_high": 152.0,
         "tier_label": "中長期"
       }
     },
     "2301.TW": {
       "short": null,
       "mid": {
-        "breakout_price": 209.5,
+        "breakout_price": 206.5,
         "anchor1_date": "2026-12-04",
         "anchor2_date": "2026-12-10",
         "anchor1_high": 233.5,
@@ -225,7 +232,7 @@
         "tier_label": "中短期"
       },
       "long": {
-        "breakout_price": 218.94,
+        "breakout_price": 217.12,
         "anchor1_date": "2026-10-07",
         "anchor2_date": "2026-12-04",
         "anchor1_high": 304.5,
@@ -237,7 +244,7 @@
       "short": null,
       "mid": null,
       "long": {
-        "breakout_price": 83.55,
+        "breakout_price": 81.89,
         "anchor1_date": "2026-10-05",
         "anchor2_date": "2026-12-10",
         "anchor1_high": 165.0,
@@ -247,9 +254,16 @@
     },
     "2308.TW": {
       "short": null,
-      "mid": null,
+      "mid": {
+        "breakout_price": 846.0,
+        "anchor1_date": "2026-12-04",
+        "anchor2_date": "2026-12-14",
+        "anchor1_high": 1305.0,
+        "anchor2_high": 999.0,
+        "tier_label": "中短期"
+      },
       "long": {
-        "breakout_price": 1143.0,
+        "breakout_price": 1122.75,
         "anchor1_date": "2026-10-06",
         "anchor2_date": "2026-12-04",
         "anchor1_high": 2115.0,
@@ -260,7 +274,7 @@
     "2313.TW": {
       "short": null,
       "mid": {
-        "breakout_price": 219.6,
+        "breakout_price": 217.5,
         "anchor1_date": "2026-12-03",
         "anchor2_date": "2026-12-10",
         "anchor1_high": 238.5,
@@ -268,7 +282,7 @@
         "tier_label": "中短期"
       },
       "long": {
-        "breakout_price": 231.39,
+        "breakout_price": 230.48,
         "anchor1_date": "2026-10-21",
         "anchor2_date": "2026-12-02",
         "anchor1_high": 266.0,
@@ -279,12 +293,19 @@
     "2316.TW": {
       "short": null,
       "mid": null,
-      "long": null
+      "long": {
+        "breakout_price": 131.27,
+        "anchor1_date": "2026-10-07",
+        "anchor2_date": "2026-12-14",
+        "anchor1_high": 191.0,
+        "anchor2_high": 135.0,
+        "tier_label": "中長期"
+      }
     },
     "2317.TW": {
       "short": null,
       "mid": {
-        "breakout_price": 209.17,
+        "breakout_price": 206.58,
         "anchor1_date": "2026-12-02",
         "anchor2_date": "2026-12-10",
         "anchor1_high": 235.0,
@@ -292,7 +313,7 @@
         "tier_label": "中短期"
       },
       "long": {
-        "breakout_price": 226.71,
+        "breakout_price": 225.88,
         "anchor1_date": "2026-10-06",
         "anchor2_date": "2026-12-02",
         "anchor1_high": 266.5,
@@ -303,7 +324,7 @@
     "2327.TW": {
       "short": null,
       "mid": {
-        "breakout_price": 334.0,
+        "breakout_price": 323.75,
         "anchor1_date": "2026-12-04",
         "anchor2_date": "2026-12-10",
         "anchor1_high": 416.0,
@@ -311,7 +332,7 @@
         "tier_label": "中短期"
       },
       "long": {
-        "breakout_price": 360.62,
+        "breakout_price": 353.69,
         "anchor1_date": "2026-10-07",
         "anchor2_date": "2026-12-04",
         "anchor1_high": 686.0,
@@ -323,7 +344,7 @@
       "short": null,
       "mid": null,
       "long": {
-        "breakout_price": 40.46,
+        "breakout_price": 39.96,
         "anchor1_date": "2026-10-29",
         "anchor2_date": "2026-12-10",
         "anchor1_high": 57.4,
@@ -333,9 +354,16 @@
     },
     "2330.TW": {
       "short": null,
-      "mid": null,
+      "mid": {
+        "breakout_price": 1952.5,
+        "anchor1_date": "2026-12-04",
+        "anchor2_date": "2026-12-14",
+        "anchor1_high": 2335.0,
+        "anchor2_high": 2080.0,
+        "tier_label": "中短期"
+      },
       "long": {
-        "breakout_price": 2286.49,
+        "breakout_price": 2280.14,
         "anchor1_date": "2026-10-07",
         "anchor2_date": "2026-12-02",
         "anchor1_high": 2585.0,
@@ -346,7 +374,7 @@
     "2344.TW": {
       "short": null,
       "mid": {
-        "breakout_price": 107.0,
+        "breakout_price": 104.75,
         "anchor1_date": "2026-12-04",
         "anchor2_date": "2026-12-10",
         "anchor1_high": 125.0,
@@ -354,7 +382,7 @@
         "tier_label": "中短期"
       },
       "long": {
-        "breakout_price": 108.54,
+        "breakout_price": 106.48,
         "anchor1_date": "2026-10-29",
         "anchor2_date": "2026-12-04",
         "anchor1_high": 178.5,
@@ -365,7 +393,7 @@
     "2351.TW": {
       "short": null,
       "mid": {
-        "breakout_price": 110.5,
+        "breakout_price": 107.62,
         "anchor1_date": "2026-12-04",
         "anchor2_date": "2026-12-10",
         "anchor1_high": 133.5,
@@ -373,7 +401,7 @@
         "tier_label": "中短期"
       },
       "long": {
-        "breakout_price": 111.72,
+        "breakout_price": 109.0,
         "anchor1_date": "2026-10-28",
         "anchor2_date": "2026-12-04",
         "anchor1_high": 207.0,
@@ -384,7 +412,7 @@
     "2355.TW": {
       "short": null,
       "mid": {
-        "breakout_price": 66.1,
+        "breakout_price": 64.62,
         "anchor1_date": "2026-12-04",
         "anchor2_date": "2026-12-10",
         "anchor1_high": 77.9,
@@ -397,10 +425,10 @@
       "short": null,
       "mid": null,
       "long": {
-        "breakout_price": 106.31,
-        "anchor1_date": "2026-09-07",
+        "breakout_price": 105.81,
+        "anchor1_date": "2026-09-08",
         "anchor2_date": "2026-12-11",
-        "anchor1_high": 144.0,
+        "anchor1_high": 142.5,
         "anchor2_high": 108.0,
         "tier_label": "中長期"
       }
@@ -408,7 +436,7 @@
     "2367.TW": {
       "short": null,
       "mid": {
-        "breakout_price": 37.45,
+        "breakout_price": 36.39,
         "anchor1_date": "2026-12-04",
         "anchor2_date": "2026-12-10",
         "anchor1_high": 45.95,
@@ -416,7 +444,7 @@
         "tier_label": "中短期"
       },
       "long": {
-        "breakout_price": 45.77,
+        "breakout_price": 45.69,
         "anchor1_date": "2026-10-06",
         "anchor2_date": "2026-12-03",
         "anchor1_high": 49.65,
@@ -426,16 +454,9 @@
     },
     "2368.TW": {
       "short": null,
-      "mid": {
-        "breakout_price": 597.0,
-        "anchor1_date": "2026-12-04",
-        "anchor2_date": "2026-12-10",
-        "anchor1_high": 963.0,
-        "anchor2_high": 780.0,
-        "tier_label": "中短期"
-      },
+      "mid": null,
       "long": {
-        "breakout_price": 960.17,
+        "breakout_price": 952.0,
         "anchor1_date": "2026-10-16",
         "anchor2_date": "2026-12-01",
         "anchor1_high": 1295.0,
@@ -447,7 +468,7 @@
       "short": null,
       "mid": null,
       "long": {
-        "breakout_price": 54.98,
+        "breakout_price": 54.65,
         "anchor1_date": "2026-10-21",
         "anchor2_date": "2026-12-10",
         "anchor1_high": 67.5,
@@ -458,7 +479,7 @@
     "2375.TW": {
       "short": null,
       "mid": {
-        "breakout_price": 77.3,
+        "breakout_price": 74.75,
         "anchor1_date": "2026-12-04",
         "anchor2_date": "2026-12-10",
         "anchor1_high": 97.7,
@@ -466,7 +487,7 @@
         "tier_label": "中短期"
       },
       "long": {
-        "breakout_price": 87.39,
+        "breakout_price": 86.11,
         "anchor1_date": "2026-10-15",
         "anchor2_date": "2026-12-04",
         "anchor1_high": 141.5,
@@ -477,7 +498,7 @@
     "2383.TW": {
       "short": null,
       "mid": {
-        "breakout_price": 3615.0,
+        "breakout_price": 3465.0,
         "anchor1_date": "2026-12-04",
         "anchor2_date": "2026-12-10",
         "anchor1_high": 4815.0,
@@ -485,7 +506,7 @@
         "tier_label": "中短期"
       },
       "long": {
-        "breakout_price": 4505.26,
+        "breakout_price": 4466.54,
         "anchor1_date": "2026-10-07",
         "anchor2_date": "2026-12-04",
         "anchor1_high": 6325.0,
@@ -497,7 +518,7 @@
       "short": null,
       "mid": null,
       "long": {
-        "breakout_price": 61.79,
+        "breakout_price": 61.53,
         "anchor1_date": "2026-10-29",
         "anchor2_date": "2026-12-10",
         "anchor1_high": 70.4,
@@ -508,7 +529,7 @@
     "2402.TW": {
       "short": null,
       "mid": {
-        "breakout_price": 38.4,
+        "breakout_price": 37.26,
         "anchor1_date": "2026-12-04",
         "anchor2_date": "2026-12-10",
         "anchor1_high": 47.5,
@@ -516,7 +537,7 @@
         "tier_label": "中短期"
       },
       "long": {
-        "breakout_price": 43.07,
+        "breakout_price": 42.51,
         "anchor1_date": "2026-10-14",
         "anchor2_date": "2026-12-04",
         "anchor1_high": 66.9,
@@ -526,9 +547,16 @@
     },
     "2408.TW": {
       "short": null,
-      "mid": null,
+      "mid": {
+        "breakout_price": 275.25,
+        "anchor1_date": "2026-12-04",
+        "anchor2_date": "2026-12-14",
+        "anchor1_high": 390.0,
+        "anchor2_high": 313.5,
+        "tier_label": "中短期"
+      },
       "long": {
-        "breakout_price": 356.92,
+        "breakout_price": 352.79,
         "anchor1_date": "2026-10-29",
         "anchor2_date": "2026-12-04",
         "anchor1_high": 497.5,
@@ -539,7 +567,7 @@
     "2426.TW": {
       "short": null,
       "mid": {
-        "breakout_price": 61.9,
+        "breakout_price": 60.67,
         "anchor1_date": "2026-12-04",
         "anchor2_date": "2026-12-10",
         "anchor1_high": 71.7,
@@ -547,7 +575,7 @@
         "tier_label": "中短期"
       },
       "long": {
-        "breakout_price": 62.44,
+        "breakout_price": 61.28,
         "anchor1_date": "2026-10-06",
         "anchor2_date": "2026-12-04",
         "anchor1_high": 118.0,
@@ -559,7 +587,7 @@
       "short": null,
       "mid": null,
       "long": {
-        "breakout_price": 150.45,
+        "breakout_price": 147.43,
         "anchor1_date": "2026-10-15",
         "anchor2_date": "2026-12-10",
         "anchor1_high": 277.0,
@@ -569,9 +597,16 @@
     },
     "2436.TW": {
       "short": null,
-      "mid": null,
+      "mid": {
+        "breakout_price": 41.68,
+        "anchor1_date": "2026-12-04",
+        "anchor2_date": "2026-12-14",
+        "anchor1_high": 52.7,
+        "anchor2_high": 45.35,
+        "tier_label": "中短期"
+      },
       "long": {
-        "breakout_price": 47.13,
+        "breakout_price": 46.43,
         "anchor1_date": "2026-10-29",
         "anchor2_date": "2026-12-04",
         "anchor1_high": 70.8,
@@ -582,7 +617,7 @@
     "2449.TW": {
       "short": null,
       "mid": {
-        "breakout_price": 158.5,
+        "breakout_price": 151.38,
         "anchor1_date": "2026-12-04",
         "anchor2_date": "2026-12-10",
         "anchor1_high": 215.5,
@@ -590,7 +625,7 @@
         "tier_label": "中短期"
       },
       "long": {
-        "breakout_price": 194.7,
+        "breakout_price": 192.1,
         "anchor1_date": "2026-10-14",
         "anchor2_date": "2026-12-04",
         "anchor1_high": 306.5,
@@ -602,7 +637,7 @@
       "short": null,
       "mid": null,
       "long": {
-        "breakout_price": 242.3,
+        "breakout_price": 240.7,
         "anchor1_date": "2026-10-29",
         "anchor2_date": "2026-12-01",
         "anchor1_high": 297.0,
@@ -613,7 +648,7 @@
     "2464.TW": {
       "short": null,
       "mid": {
-        "breakout_price": 179.0,
+        "breakout_price": 176.62,
         "anchor1_date": "2026-12-04",
         "anchor2_date": "2026-12-10",
         "anchor1_high": 198.0,
@@ -621,7 +656,7 @@
         "tier_label": "中短期"
       },
       "long": {
-        "breakout_price": 195.76,
+        "breakout_price": 195.48,
         "anchor1_date": "2026-10-05",
         "anchor2_date": "2026-12-04",
         "anchor1_high": 209.5,
@@ -633,7 +668,7 @@
       "short": null,
       "mid": null,
       "long": {
-        "breakout_price": 266.63,
+        "breakout_price": 259.29,
         "anchor1_date": "2026-10-12",
         "anchor2_date": "2026-12-10",
         "anchor1_high": 597.0,
@@ -644,7 +679,7 @@
     "2472.TW": {
       "short": null,
       "mid": {
-        "breakout_price": 126.0,
+        "breakout_price": 121.12,
         "anchor1_date": "2026-12-04",
         "anchor2_date": "2026-12-10",
         "anchor1_high": 165.0,
@@ -652,7 +687,7 @@
         "tier_label": "中短期"
       },
       "long": {
-        "breakout_price": 145.0,
+        "breakout_price": 142.5,
         "anchor1_date": "2026-10-14",
         "anchor2_date": "2026-12-04",
         "anchor1_high": 252.5,
@@ -663,7 +698,7 @@
     "2478.TW": {
       "short": null,
       "mid": {
-        "breakout_price": 80.0,
+        "breakout_price": 77.77,
         "anchor1_date": "2026-12-04",
         "anchor2_date": "2026-12-10",
         "anchor1_high": 97.8,
@@ -671,7 +706,7 @@
         "tier_label": "中短期"
       },
       "long": {
-        "breakout_price": 85.27,
+        "breakout_price": 83.7,
         "anchor1_date": "2026-10-16",
         "anchor2_date": "2026-12-04",
         "anchor1_high": 149.5,
@@ -683,7 +718,7 @@
       "short": null,
       "mid": null,
       "long": {
-        "breakout_price": 25.85,
+        "breakout_price": 25.49,
         "anchor1_date": "2026-10-22",
         "anchor2_date": "2026-12-03",
         "anchor1_high": 39.2,
@@ -695,7 +730,7 @@
       "short": null,
       "mid": null,
       "long": {
-        "breakout_price": 234.04,
+        "breakout_price": 228.23,
         "anchor1_date": "2026-10-29",
         "anchor2_date": "2026-12-04",
         "anchor1_high": 431.5,
@@ -706,7 +741,7 @@
     "2493.TW": {
       "short": null,
       "mid": {
-        "breakout_price": 126.5,
+        "breakout_price": 123.38,
         "anchor1_date": "2026-12-04",
         "anchor2_date": "2026-12-10",
         "anchor1_high": 151.5,
@@ -714,7 +749,7 @@
         "tier_label": "中短期"
       },
       "long": {
-        "breakout_price": 134.74,
+        "breakout_price": 132.65,
         "anchor1_date": "2026-10-12",
         "anchor2_date": "2026-12-04",
         "anchor1_high": 229.0,
@@ -725,7 +760,7 @@
     "2855.TW": {
       "short": null,
       "mid": {
-        "breakout_price": 47.5,
+        "breakout_price": 47.09,
         "anchor1_date": "2026-12-04",
         "anchor2_date": "2026-12-10",
         "anchor1_high": 50.8,
@@ -733,7 +768,7 @@
         "tier_label": "中短期"
       },
       "long": {
-        "breakout_price": 48.57,
+        "breakout_price": 48.29,
         "anchor1_date": "2026-10-16",
         "anchor2_date": "2026-12-04",
         "anchor1_high": 60.0,
@@ -744,7 +779,7 @@
     "3006.TW": {
       "short": null,
       "mid": {
-        "breakout_price": 191.0,
+        "breakout_price": 186.0,
         "anchor1_date": "2026-12-04",
         "anchor2_date": "2026-12-10",
         "anchor1_high": 231.0,
@@ -752,7 +787,7 @@
         "tier_label": "中短期"
       },
       "long": {
-        "breakout_price": 212.38,
+        "breakout_price": 210.06,
         "anchor1_date": "2026-10-29",
         "anchor2_date": "2026-12-04",
         "anchor1_high": 291.5,
@@ -764,7 +799,7 @@
       "short": null,
       "mid": null,
       "long": {
-        "breakout_price": 4198.5,
+        "breakout_price": 4124.38,
         "anchor1_date": "2026-10-13",
         "anchor2_date": "2026-12-10",
         "anchor1_high": 7460.0,
@@ -775,7 +810,7 @@
     "3010.TW": {
       "short": null,
       "mid": {
-        "breakout_price": 104.0,
+        "breakout_price": 102.75,
         "anchor1_date": "2026-12-04",
         "anchor2_date": "2026-12-10",
         "anchor1_high": 114.0,
@@ -783,7 +818,7 @@
         "tier_label": "中短期"
       },
       "long": {
-        "breakout_price": 106.62,
+        "breakout_price": 105.69,
         "anchor1_date": "2026-10-29",
         "anchor2_date": "2026-12-04",
         "anchor1_high": 138.0,
@@ -794,7 +829,7 @@
     "3016.TW": {
       "short": null,
       "mid": {
-        "breakout_price": 75.9,
+        "breakout_price": 72.58,
         "anchor1_date": "2026-12-04",
         "anchor2_date": "2026-12-10",
         "anchor1_high": 102.5,
@@ -802,7 +837,7 @@
         "tier_label": "中短期"
       },
       "long": {
-        "breakout_price": 83.13,
+        "breakout_price": 80.71,
         "anchor1_date": "2026-10-08",
         "anchor2_date": "2026-12-04",
         "anchor1_high": 194.5,
@@ -813,7 +848,7 @@
     "3019.TW": {
       "short": null,
       "mid": {
-        "breakout_price": 116.0,
+        "breakout_price": 114.75,
         "anchor1_date": "2026-12-02",
         "anchor2_date": "2026-12-10",
         "anchor1_high": 128.5,
@@ -821,26 +856,19 @@
         "tier_label": "中短期"
       },
       "long": {
-        "breakout_price": 140.17,
-        "anchor1_date": "2026-09-07",
+        "breakout_price": 140.56,
+        "anchor1_date": "2026-10-06",
         "anchor2_date": "2026-11-13",
-        "anchor1_high": 145.5,
+        "anchor1_high": 143.5,
         "anchor2_high": 142.0,
         "tier_label": "中長期"
       }
     },
     "3026.TW": {
       "short": null,
-      "mid": {
-        "breakout_price": 317.0,
-        "anchor1_date": "2026-12-04",
-        "anchor2_date": "2026-12-10",
-        "anchor1_high": 505.0,
-        "anchor2_high": 411.0,
-        "tier_label": "中短期"
-      },
+      "mid": null,
       "long": {
-        "breakout_price": 410.6,
+        "breakout_price": 398.8,
         "anchor1_date": "2026-10-21",
         "anchor2_date": "2026-12-04",
         "anchor1_high": 859.0,
@@ -851,7 +879,7 @@
     "3030.TW": {
       "short": null,
       "mid": {
-        "breakout_price": 204.0,
+        "breakout_price": 200.12,
         "anchor1_date": "2026-12-04",
         "anchor2_date": "2026-12-10",
         "anchor1_high": 235.0,
@@ -859,7 +887,7 @@
         "tier_label": "中短期"
       },
       "long": {
-        "breakout_price": 216.19,
+        "breakout_price": 213.84,
         "anchor1_date": "2026-10-12",
         "anchor2_date": "2026-12-04",
         "anchor1_high": 322.0,
@@ -870,7 +898,7 @@
     "3033.TW": {
       "short": null,
       "mid": {
-        "breakout_price": 34.13,
+        "breakout_price": 33.82,
         "anchor1_date": "2026-12-02",
         "anchor2_date": "2026-12-10",
         "anchor1_high": 37.3,
@@ -878,7 +906,7 @@
         "tier_label": "中短期"
       },
       "long": {
-        "breakout_price": 35.04,
+        "breakout_price": 34.81,
         "anchor1_date": "2026-10-13",
         "anchor2_date": "2026-12-02",
         "anchor1_high": 45.0,
@@ -889,12 +917,19 @@
     "3034.TW": {
       "short": null,
       "mid": null,
-      "long": null
+      "long": {
+        "breakout_price": 429.38,
+        "anchor1_date": "2026-10-29",
+        "anchor2_date": "2026-12-14",
+        "anchor1_high": 600.0,
+        "anchor2_high": 444.0,
+        "tier_label": "中長期"
+      }
     },
     "3035.TW": {
       "short": null,
       "mid": {
-        "breakout_price": 183.0,
+        "breakout_price": 180.75,
         "anchor1_date": "2026-12-04",
         "anchor2_date": "2026-12-10",
         "anchor1_high": 201.0,
@@ -902,7 +937,7 @@
         "tier_label": "中短期"
       },
       "long": {
-        "breakout_price": 191.62,
+        "breakout_price": 190.44,
         "anchor1_date": "2026-10-29",
         "anchor2_date": "2026-12-04",
         "anchor1_high": 231.5,
@@ -912,16 +947,9 @@
     },
     "3037.TW": {
       "short": null,
-      "mid": {
-        "breakout_price": 566.0,
-        "anchor1_date": "2026-12-04",
-        "anchor2_date": "2026-12-10",
-        "anchor1_high": 858.0,
-        "anchor2_high": 712.0,
-        "tier_label": "中短期"
-      },
+      "mid": null,
       "long": {
-        "breakout_price": 748.34,
+        "breakout_price": 734.63,
         "anchor1_date": "2026-10-05",
         "anchor2_date": "2026-12-04",
         "anchor1_high": 1420.0,
@@ -932,7 +960,7 @@
     "3044.TW": {
       "short": null,
       "mid": {
-        "breakout_price": 536.0,
+        "breakout_price": 534.0,
         "anchor1_date": "2026-11-13",
         "anchor2_date": "2026-12-10",
         "anchor1_high": 582.0,
@@ -940,7 +968,7 @@
         "tier_label": "中短期"
       },
       "long": {
-        "breakout_price": 556.7,
+        "breakout_price": 555.6,
         "anchor1_date": "2026-10-14",
         "anchor2_date": "2026-11-13",
         "anchor1_high": 604.0,
@@ -950,9 +978,16 @@
     },
     "3059.TW": {
       "short": null,
-      "mid": null,
+      "mid": {
+        "breakout_price": 35.11,
+        "anchor1_date": "2026-12-02",
+        "anchor2_date": "2026-12-14",
+        "anchor1_high": 36.55,
+        "anchor2_high": 35.5,
+        "tier_label": "中短期"
+      },
       "long": {
-        "breakout_price": 35.55,
+        "breakout_price": 35.45,
         "anchor1_date": "2026-10-29",
         "anchor2_date": "2026-12-02",
         "anchor1_high": 38.95,
@@ -976,7 +1011,7 @@
       "short": null,
       "mid": null,
       "long": {
-        "breakout_price": 113.47,
+        "breakout_price": 111.59,
         "anchor1_date": "2026-10-15",
         "anchor2_date": "2026-12-10",
         "anchor1_high": 192.5,
@@ -1011,7 +1046,7 @@
     "3167.TW": {
       "short": null,
       "mid": {
-        "breakout_price": 534.0,
+        "breakout_price": 504.0,
         "anchor1_date": "2026-12-04",
         "anchor2_date": "2026-12-10",
         "anchor1_high": 774.0,
@@ -1019,7 +1054,7 @@
         "tier_label": "中短期"
       },
       "long": {
-        "breakout_price": 792.0,
+        "breakout_price": 785.0,
         "anchor1_date": "2026-10-29",
         "anchor2_date": "2026-11-13",
         "anchor1_high": 1030.0,
@@ -1029,9 +1064,16 @@
     },
     "3189.TW": {
       "short": null,
-      "mid": null,
+      "mid": {
+        "breakout_price": 359.5,
+        "anchor1_date": "2026-12-04",
+        "anchor2_date": "2026-12-14",
+        "anchor1_high": 634.0,
+        "anchor2_high": 451.0,
+        "tier_label": "中短期"
+      },
       "long": {
-        "breakout_price": 513.71,
+        "breakout_price": 498.68,
         "anchor1_date": "2026-10-27",
         "anchor2_date": "2026-12-04",
         "anchor1_high": 1055.0,
@@ -1081,7 +1123,7 @@
       "short": null,
       "mid": null,
       "long": {
-        "breakout_price": 34.44,
+        "breakout_price": 33.82,
         "anchor1_date": "2026-09-14",
         "anchor2_date": "2026-12-11",
         "anchor1_high": 72.9,
@@ -1116,7 +1158,7 @@
     "3305.TW": {
       "short": null,
       "mid": {
-        "breakout_price": 107.2,
+        "breakout_price": 106.6,
         "anchor1_date": "2026-12-04",
         "anchor2_date": "2026-12-11",
         "anchor1_high": 112.0,
@@ -1124,7 +1166,7 @@
         "tier_label": "中短期"
       },
       "long": {
-        "breakout_price": 114.91,
+        "breakout_price": 114.75,
         "anchor1_date": "2026-10-20",
         "anchor2_date": "2026-11-13",
         "anchor1_high": 121.0,
@@ -1171,7 +1213,7 @@
     "3406.TW": {
       "short": null,
       "mid": {
-        "breakout_price": 614.0,
+        "breakout_price": 583.0,
         "anchor1_date": "2026-12-04",
         "anchor2_date": "2026-12-10",
         "anchor1_high": 862.0,
@@ -1179,7 +1221,7 @@
         "tier_label": "中短期"
       },
       "long": {
-        "breakout_price": 725.08,
+        "breakout_price": 707.29,
         "anchor1_date": "2026-10-29",
         "anchor2_date": "2026-12-02",
         "anchor1_high": 1330.0,
@@ -1202,7 +1244,7 @@
     "3450.TW": {
       "short": null,
       "mid": {
-        "breakout_price": 257.0,
+        "breakout_price": 245.5,
         "anchor1_date": "2026-12-04",
         "anchor2_date": "2026-12-10",
         "anchor1_high": 349.0,
@@ -1210,7 +1252,7 @@
         "tier_label": "中短期"
       },
       "long": {
-        "breakout_price": 305.1,
+        "breakout_price": 299.61,
         "anchor1_date": "2026-10-05",
         "anchor2_date": "2026-12-04",
         "anchor1_high": 574.0,
@@ -1245,7 +1287,7 @@
     "3504.TW": {
       "short": null,
       "mid": {
-        "breakout_price": 40.9,
+        "breakout_price": 39.64,
         "anchor1_date": "2026-12-04",
         "anchor2_date": "2026-12-10",
         "anchor1_high": 51.0,
@@ -1253,7 +1295,7 @@
         "tier_label": "中短期"
       },
       "long": {
-        "breakout_price": 42.76,
+        "breakout_price": 41.73,
         "anchor1_date": "2026-10-16",
         "anchor2_date": "2026-12-04",
         "anchor1_high": 85.0,
@@ -1263,9 +1305,16 @@
     },
     "3532.TW": {
       "short": null,
-      "mid": null,
+      "mid": {
+        "breakout_price": 156.25,
+        "anchor1_date": "2026-12-04",
+        "anchor2_date": "2026-12-14",
+        "anchor1_high": 227.5,
+        "anchor2_high": 180.0,
+        "tier_label": "中短期"
+      },
       "long": {
-        "breakout_price": 166.34,
+        "breakout_price": 158.7,
         "anchor1_date": "2026-10-08",
         "anchor2_date": "2026-12-04",
         "anchor1_high": 518.0,
@@ -1276,7 +1325,7 @@
     "3563.TW": {
       "short": null,
       "mid": {
-        "breakout_price": 518.0,
+        "breakout_price": 505.5,
         "anchor1_date": "2026-12-04",
         "anchor2_date": "2026-12-10",
         "anchor1_high": 618.0,
@@ -1284,7 +1333,7 @@
         "tier_label": "中短期"
       },
       "long": {
-        "breakout_price": 579.49,
+        "breakout_price": 574.67,
         "anchor1_date": "2026-10-01",
         "anchor2_date": "2026-12-04",
         "anchor1_high": 825.0,
@@ -1294,9 +1343,16 @@
     },
     "3605.TW": {
       "short": null,
-      "mid": null,
+      "mid": {
+        "breakout_price": 107.5,
+        "anchor1_date": "2026-12-04",
+        "anchor2_date": "2026-12-14",
+        "anchor1_high": 134.5,
+        "anchor2_high": 116.5,
+        "tier_label": "中短期"
+      },
       "long": {
-        "breakout_price": 120.9,
+        "breakout_price": 119.2,
         "anchor1_date": "2026-10-14",
         "anchor2_date": "2026-12-04",
         "anchor1_high": 194.0,
@@ -1338,7 +1394,7 @@
     "3645.TW": {
       "short": null,
       "mid": {
-        "breakout_price": 42.7,
+        "breakout_price": 41.8,
         "anchor1_date": "2026-12-04",
         "anchor2_date": "2026-12-10",
         "anchor1_high": 49.9,
@@ -1346,7 +1402,7 @@
         "tier_label": "中短期"
       },
       "long": {
-        "breakout_price": 43.31,
+        "breakout_price": 42.48,
         "anchor1_date": "2026-10-22",
         "anchor2_date": "2026-12-04",
         "anchor1_high": 73.8,
@@ -1368,16 +1424,9 @@
     },
     "3711.TW": {
       "short": null,
-      "mid": {
-        "breakout_price": 491.0,
-        "anchor1_date": "2026-12-04",
-        "anchor2_date": "2026-12-10",
-        "anchor1_high": 619.0,
-        "anchor2_high": 555.0,
-        "tier_label": "中短期"
-      },
+      "mid": null,
       "long": {
-        "breakout_price": 586.09,
+        "breakout_price": 581.97,
         "anchor1_date": "2026-10-14",
         "anchor2_date": "2026-12-04",
         "anchor1_high": 763.0,
@@ -1388,7 +1437,7 @@
     "3714.TW": {
       "short": null,
       "mid": {
-        "breakout_price": 72.7,
+        "breakout_price": 70.85,
         "anchor1_date": "2026-12-04",
         "anchor2_date": "2026-12-10",
         "anchor1_high": 87.5,
@@ -1399,7 +1448,14 @@
     },
     "3715.TW": {
       "short": null,
-      "mid": null,
+      "mid": {
+        "breakout_price": 155.5,
+        "anchor1_date": "2026-12-04",
+        "anchor2_date": "2026-12-14",
+        "anchor1_high": 176.5,
+        "anchor2_high": 162.5,
+        "tier_label": "中短期"
+      },
       "long": null
     },
     "4510.TWO": {
@@ -1417,7 +1473,7 @@
     "4526.TW": {
       "short": null,
       "mid": {
-        "breakout_price": 35.4,
+        "breakout_price": 34.22,
         "anchor1_date": "2026-11-13",
         "anchor2_date": "2026-12-10",
         "anchor1_high": 62.7,
@@ -1442,7 +1498,7 @@
       "short": null,
       "mid": null,
       "long": {
-        "breakout_price": 57.48,
+        "breakout_price": 57.25,
         "anchor1_date": "2026-10-29",
         "anchor2_date": "2026-12-10",
         "anchor1_high": 65.3,
@@ -1466,7 +1522,7 @@
       "short": null,
       "mid": null,
       "long": {
-        "breakout_price": 132.29,
+        "breakout_price": 130.99,
         "anchor1_date": "2026-10-07",
         "anchor2_date": "2026-12-10",
         "anchor1_high": 193.5,
@@ -1478,7 +1534,7 @@
       "short": null,
       "mid": null,
       "long": {
-        "breakout_price": 35.69,
+        "breakout_price": 35.44,
         "anchor1_date": "2026-10-28",
         "anchor2_date": "2026-12-10",
         "anchor1_high": 44.5,
@@ -1512,7 +1568,7 @@
       "short": null,
       "mid": null,
       "long": {
-        "breakout_price": 68.64,
+        "breakout_price": 68.0,
         "anchor1_date": "2026-10-29",
         "anchor2_date": "2026-12-10",
         "anchor1_high": 90.4,
@@ -1523,14 +1579,7 @@
     "4576.TW": {
       "short": null,
       "mid": null,
-      "long": {
-        "breakout_price": 255.91,
-        "anchor1_date": "2026-09-07",
-        "anchor2_date": "2026-12-11",
-        "anchor1_high": 258.0,
-        "anchor2_high": 256.0,
-        "tier_label": "中長期"
-      }
+      "long": null
     },
     "4577.TWO": {
       "short": null,
@@ -1548,10 +1597,10 @@
       "short": null,
       "mid": null,
       "long": {
-        "breakout_price": 410.77,
-        "anchor1_date": "2026-09-07",
+        "breakout_price": 411.31,
+        "anchor1_date": "2026-09-08",
         "anchor2_date": "2026-12-10",
-        "anchor1_high": 490.0,
+        "anchor1_high": 467.5,
         "anchor2_high": 415.5,
         "tier_label": "中長期"
       }
@@ -1560,7 +1609,7 @@
       "short": null,
       "mid": null,
       "long": {
-        "breakout_price": 234.32,
+        "breakout_price": 233.03,
         "anchor1_date": "2026-10-14",
         "anchor2_date": "2026-12-10",
         "anchor1_high": 290.0,
@@ -1572,7 +1621,7 @@
       "short": null,
       "mid": null,
       "long": {
-        "breakout_price": 94.82,
+        "breakout_price": 91.78,
         "anchor1_date": "2026-10-05",
         "anchor2_date": "2026-12-10",
         "anchor1_high": 244.0,
@@ -1634,7 +1683,7 @@
       "short": null,
       "mid": null,
       "long": {
-        "breakout_price": 101.69,
+        "breakout_price": 100.32,
         "anchor1_date": "2026-10-12",
         "anchor2_date": "2026-12-09",
         "anchor1_high": 163.0,
@@ -1645,14 +1694,21 @@
     "4927.TW": {
       "short": null,
       "mid": {
-        "breakout_price": 40.5,
+        "breakout_price": 39.31,
         "anchor1_date": "2026-12-04",
         "anchor2_date": "2026-12-10",
         "anchor1_high": 50.0,
         "anchor2_high": 45.25,
         "tier_label": "中短期"
       },
-      "long": null
+      "long": {
+        "breakout_price": 41.34,
+        "anchor1_date": "2026-11-12",
+        "anchor2_date": "2026-12-04",
+        "anchor1_high": 65.4,
+        "anchor2_high": 50.0,
+        "tier_label": "中長期"
+      }
     },
     "4931.TWO": {
       "short": null,
@@ -1695,7 +1751,7 @@
     "4952.TW": {
       "short": null,
       "mid": {
-        "breakout_price": 37.5,
+        "breakout_price": 37.01,
         "anchor1_date": "2026-12-04",
         "anchor2_date": "2026-12-10",
         "anchor1_high": 41.4,
@@ -1703,7 +1759,7 @@
         "tier_label": "中短期"
       },
       "long": {
-        "breakout_price": 39.41,
+        "breakout_price": 39.16,
         "anchor1_date": "2026-10-05",
         "anchor2_date": "2026-12-04",
         "anchor1_high": 51.6,
@@ -1714,7 +1770,7 @@
     "4956.TW": {
       "short": null,
       "mid": {
-        "breakout_price": 25.95,
+        "breakout_price": 25.23,
         "anchor1_date": "2026-12-04",
         "anchor2_date": "2026-12-10",
         "anchor1_high": 31.75,
@@ -1722,7 +1778,7 @@
         "tier_label": "中短期"
       },
       "long": {
-        "breakout_price": 28.38,
+        "breakout_price": 27.96,
         "anchor1_date": "2026-10-05",
         "anchor2_date": "2026-12-04",
         "anchor1_high": 49.0,
@@ -1733,7 +1789,7 @@
     "4958.TW": {
       "short": null,
       "mid": {
-        "breakout_price": 314.0,
+        "breakout_price": 299.25,
         "anchor1_date": "2026-12-04",
         "anchor2_date": "2026-12-10",
         "anchor1_high": 432.0,
@@ -1741,7 +1797,7 @@
         "tier_label": "中短期"
       },
       "long": {
-        "breakout_price": 381.79,
+        "breakout_price": 375.52,
         "anchor1_date": "2026-10-22",
         "anchor2_date": "2026-12-04",
         "anchor1_high": 614.0,
@@ -1752,7 +1808,7 @@
     "4967.TW": {
       "short": null,
       "mid": {
-        "breakout_price": 214.0,
+        "breakout_price": 210.38,
         "anchor1_date": "2026-12-04",
         "anchor2_date": "2026-12-10",
         "anchor1_high": 243.0,
@@ -1760,7 +1816,7 @@
         "tier_label": "中短期"
       },
       "long": {
-        "breakout_price": 227.12,
+        "breakout_price": 225.0,
         "anchor1_date": "2026-11-09",
         "anchor2_date": "2026-12-01",
         "anchor1_high": 284.5,
@@ -1771,7 +1827,7 @@
     "4976.TW": {
       "short": null,
       "mid": {
-        "breakout_price": 26.45,
+        "breakout_price": 25.96,
         "anchor1_date": "2026-12-04",
         "anchor2_date": "2026-12-10",
         "anchor1_high": 30.35,
@@ -1779,7 +1835,7 @@
         "tier_label": "中短期"
       },
       "long": {
-        "breakout_price": 27.29,
+        "breakout_price": 26.91,
         "anchor1_date": "2026-10-13",
         "anchor2_date": "2026-12-04",
         "anchor1_high": 44.1,
@@ -1790,7 +1846,7 @@
     "4977.TW": {
       "short": null,
       "mid": {
-        "breakout_price": 123.25,
+        "breakout_price": 119.56,
         "anchor1_date": "2026-11-18",
         "anchor2_date": "2026-12-10",
         "anchor1_high": 197.0,
@@ -1798,7 +1854,7 @@
         "tier_label": "中短期"
       },
       "long": {
-        "breakout_price": 195.57,
+        "breakout_price": 195.5,
         "anchor1_date": "2026-10-29",
         "anchor2_date": "2026-11-18",
         "anchor1_high": 198.0,
@@ -1821,7 +1877,7 @@
     "4989.TW": {
       "short": null,
       "mid": {
-        "breakout_price": 41.4,
+        "breakout_price": 40.08,
         "anchor1_date": "2026-12-04",
         "anchor2_date": "2026-12-10",
         "anchor1_high": 52.0,
@@ -1829,7 +1885,7 @@
         "tier_label": "中短期"
       },
       "long": {
-        "breakout_price": 45.54,
+        "breakout_price": 44.74,
         "anchor1_date": "2026-10-22",
         "anchor2_date": "2026-12-04",
         "anchor1_high": 75.4,
@@ -1860,7 +1916,7 @@
       "short": null,
       "mid": null,
       "long": {
-        "breakout_price": 80.57,
+        "breakout_price": 80.02,
         "anchor1_date": "2026-10-08",
         "anchor2_date": "2026-12-02",
         "anchor1_high": 106.0,
@@ -1883,7 +1939,7 @@
     "5285.TW": {
       "short": null,
       "mid": {
-        "breakout_price": 62.9,
+        "breakout_price": 61.75,
         "anchor1_date": "2026-12-04",
         "anchor2_date": "2026-12-10",
         "anchor1_high": 72.1,
@@ -1891,7 +1947,7 @@
         "tier_label": "中短期"
       },
       "long": {
-        "breakout_price": 65.04,
+        "breakout_price": 64.16,
         "anchor1_date": "2026-10-07",
         "anchor2_date": "2026-12-04",
         "anchor1_high": 106.5,
@@ -2036,7 +2092,7 @@
       "short": null,
       "mid": null,
       "long": {
-        "breakout_price": 71.44,
+        "breakout_price": 70.93,
         "anchor1_date": "2026-10-20",
         "anchor2_date": "2026-12-10",
         "anchor1_high": 91.5,
@@ -2046,13 +2102,20 @@
     },
     "5471.TW": {
       "short": null,
-      "mid": null,
-      "long": {
-        "breakout_price": 38.54,
-        "anchor1_date": "2026-09-07",
+      "mid": {
+        "breakout_price": 38.39,
+        "anchor1_date": "2026-12-04",
         "anchor2_date": "2026-12-10",
-        "anchor1_high": 62.1,
+        "anchor1_high": 41.2,
         "anchor2_high": 39.95,
+        "tier_label": "中短期"
+      },
+      "long": {
+        "breakout_price": 38.39,
+        "anchor1_date": "2026-10-05",
+        "anchor2_date": "2026-12-04",
+        "anchor1_high": 54.0,
+        "anchor2_high": 41.2,
         "tier_label": "中長期"
       }
     },
@@ -2084,7 +2147,7 @@
       "short": null,
       "mid": null,
       "long": {
-        "breakout_price": 23.73,
+        "breakout_price": 23.5,
         "anchor1_date": "2026-10-28",
         "anchor2_date": "2026-12-10",
         "anchor1_high": 31.75,
@@ -2192,9 +2255,16 @@
     },
     "6153.TW": {
       "short": null,
-      "mid": null,
+      "mid": {
+        "breakout_price": 12.33,
+        "anchor1_date": "2026-12-04",
+        "anchor2_date": "2026-12-14",
+        "anchor1_high": 14.8,
+        "anchor2_high": 13.15,
+        "tier_label": "中短期"
+      },
       "long": {
-        "breakout_price": 13.58,
+        "breakout_price": 13.42,
         "anchor1_date": "2026-10-16",
         "anchor2_date": "2026-12-04",
         "anchor1_high": 19.85,
@@ -2205,7 +2275,7 @@
     "6168.TW": {
       "short": null,
       "mid": {
-        "breakout_price": 21.67,
+        "breakout_price": 20.98,
         "anchor1_date": "2026-12-02",
         "anchor2_date": "2026-12-10",
         "anchor1_high": 28.5,
@@ -2213,7 +2283,7 @@
         "tier_label": "中短期"
       },
       "long": {
-        "breakout_price": 22.83,
+        "breakout_price": 22.27,
         "anchor1_date": "2026-10-05",
         "anchor2_date": "2026-12-02",
         "anchor1_high": 50.6,
@@ -2244,7 +2314,7 @@
       "short": null,
       "mid": null,
       "long": {
-        "breakout_price": 73.23,
+        "breakout_price": 72.67,
         "anchor1_date": "2026-10-30",
         "anchor2_date": "2026-12-11",
         "anchor1_high": 91.6,
@@ -2287,7 +2357,7 @@
       "short": null,
       "mid": null,
       "long": {
-        "breakout_price": 74.95,
+        "breakout_price": 74.44,
         "anchor1_date": "2026-10-13",
         "anchor2_date": "2026-12-10",
         "anchor1_high": 97.5,
@@ -2299,7 +2369,7 @@
       "short": null,
       "mid": null,
       "long": {
-        "breakout_price": 113.99,
+        "breakout_price": 113.4,
         "anchor1_date": "2026-09-29",
         "anchor2_date": "2026-12-08",
         "anchor1_high": 145.0,
@@ -2311,7 +2381,7 @@
       "short": null,
       "mid": null,
       "long": {
-        "breakout_price": 53.5,
+        "breakout_price": 51.75,
         "anchor1_date": "2026-10-21",
         "anchor2_date": "2026-12-04",
         "anchor1_high": 120.0,
@@ -2322,7 +2392,7 @@
     "6213.TW": {
       "short": null,
       "mid": {
-        "breakout_price": 483.0,
+        "breakout_price": 465.5,
         "anchor1_date": "2026-12-04",
         "anchor2_date": "2026-12-10",
         "anchor1_high": 623.0,
@@ -2330,7 +2400,7 @@
         "tier_label": "中短期"
       },
       "long": {
-        "breakout_price": 550.72,
+        "breakout_price": 541.69,
         "anchor1_date": "2026-10-22",
         "anchor2_date": "2026-12-04",
         "anchor1_high": 885.0,
@@ -2342,7 +2412,7 @@
       "short": null,
       "mid": null,
       "long": {
-        "breakout_price": 74.91,
+        "breakout_price": 74.38,
         "anchor1_date": "2026-10-29",
         "anchor2_date": "2026-12-10",
         "anchor1_high": 92.7,
@@ -2353,7 +2423,7 @@
     "6224.TW": {
       "short": null,
       "mid": {
-        "breakout_price": 48.18,
+        "breakout_price": 46.94,
         "anchor1_date": "2026-12-04",
         "anchor2_date": "2026-12-11",
         "anchor1_high": 58.1,
@@ -2361,7 +2431,7 @@
         "tier_label": "中短期"
       },
       "long": {
-        "breakout_price": 51.87,
+        "breakout_price": 51.09,
         "anchor1_date": "2026-10-22",
         "anchor2_date": "2026-12-04",
         "anchor1_high": 80.7,
@@ -2371,9 +2441,16 @@
     },
     "6226.TW": {
       "short": null,
-      "mid": null,
+      "mid": {
+        "breakout_price": 21.35,
+        "anchor1_date": "2026-12-04",
+        "anchor2_date": "2026-12-14",
+        "anchor1_high": 27.5,
+        "anchor2_high": 23.4,
+        "tier_label": "中短期"
+      },
       "long": {
-        "breakout_price": 22.79,
+        "breakout_price": 22.2,
         "anchor1_date": "2026-10-29",
         "anchor2_date": "2026-12-04",
         "anchor1_high": 42.8,
@@ -2384,15 +2461,15 @@
     "6269.TW": {
       "short": null,
       "mid": {
-        "breakout_price": 50.9,
-        "anchor1_date": "2026-12-04",
-        "anchor2_date": "2026-12-10",
-        "anchor1_high": 67.9,
-        "anchor2_high": 59.4,
+        "breakout_price": 59.08,
+        "anchor1_date": "2026-11-13",
+        "anchor2_date": "2026-12-02",
+        "anchor1_high": 82.9,
+        "anchor2_high": 70.0,
         "tier_label": "中短期"
       },
       "long": {
-        "breakout_price": 67.41,
+        "breakout_price": 66.74,
         "anchor1_date": "2026-10-21",
         "anchor2_date": "2026-11-13",
         "anchor1_high": 93.0,
@@ -2403,7 +2480,7 @@
     "6271.TW": {
       "short": null,
       "mid": {
-        "breakout_price": 213.33,
+        "breakout_price": 210.92,
         "anchor1_date": "2026-12-02",
         "anchor2_date": "2026-12-10",
         "anchor1_high": 237.5,
@@ -2411,7 +2488,7 @@
         "tier_label": "中短期"
       },
       "long": {
-        "breakout_price": 233.93,
+        "breakout_price": 233.57,
         "anchor1_date": "2026-10-12",
         "anchor2_date": "2026-12-02",
         "anchor1_high": 250.0,
@@ -2442,7 +2519,7 @@
       "short": null,
       "mid": null,
       "long": {
-        "breakout_price": 181.95,
+        "breakout_price": 178.32,
         "anchor1_date": "2026-10-22",
         "anchor2_date": "2026-12-10",
         "anchor1_high": 316.5,
@@ -2473,7 +2550,7 @@
       "short": null,
       "mid": null,
       "long": {
-        "breakout_price": 216.74,
+        "breakout_price": 215.44,
         "anchor1_date": "2026-10-21",
         "anchor2_date": "2026-12-01",
         "anchor1_high": 266.0,
@@ -2522,7 +2599,7 @@
     "6438.TW": {
       "short": null,
       "mid": {
-        "breakout_price": 128.0,
+        "breakout_price": 125.62,
         "anchor1_date": "2026-12-04",
         "anchor2_date": "2026-12-10",
         "anchor1_high": 147.0,
@@ -2530,7 +2607,7 @@
         "tier_label": "中短期"
       },
       "long": {
-        "breakout_price": 138.23,
+        "breakout_price": 137.06,
         "anchor1_date": "2026-10-15",
         "anchor2_date": "2026-12-01",
         "anchor1_high": 187.0,
@@ -2541,7 +2618,7 @@
     "6442.TW": {
       "short": null,
       "mid": {
-        "breakout_price": 910.0,
+        "breakout_price": 870.0,
         "anchor1_date": "2026-12-04",
         "anchor2_date": "2026-12-10",
         "anchor1_high": 1230.0,
@@ -2549,7 +2626,7 @@
         "tier_label": "中短期"
       },
       "long": {
-        "breakout_price": 1110.0,
+        "breakout_price": 1095.0,
         "anchor1_date": "2026-10-07",
         "anchor2_date": "2026-12-04",
         "anchor1_high": 1815.0,
@@ -2560,7 +2637,7 @@
     "6456.TW": {
       "short": null,
       "mid": {
-        "breakout_price": 55.8,
+        "breakout_price": 53.4,
         "anchor1_date": "2026-11-13",
         "anchor2_date": "2026-12-10",
         "anchor1_high": 111.0,
@@ -2568,7 +2645,7 @@
         "tier_label": "中短期"
       },
       "long": {
-        "breakout_price": 105.77,
+        "breakout_price": 105.55,
         "anchor1_date": "2026-10-29",
         "anchor2_date": "2026-11-13",
         "anchor1_high": 113.5,
@@ -2685,7 +2762,7 @@
       "short": null,
       "mid": null,
       "long": {
-        "breakout_price": 34.33,
+        "breakout_price": 33.49,
         "anchor1_date": "2026-10-19",
         "anchor2_date": "2026-12-10",
         "anchor1_high": 68.0,
@@ -2707,20 +2784,13 @@
     },
     "6706.TW": {
       "short": null,
-      "mid": {
-        "breakout_price": 98.0,
+      "mid": null,
+      "long": {
+        "breakout_price": 96.5,
         "anchor1_date": "2026-11-12",
         "anchor2_date": "2026-12-10",
         "anchor1_high": 134.0,
         "anchor2_high": 104.0,
-        "tier_label": "中短期"
-      },
-      "long": {
-        "breakout_price": 102.62,
-        "anchor1_date": "2026-10-22",
-        "anchor2_date": "2026-11-12",
-        "anchor1_high": 151.0,
-        "anchor2_high": 134.0,
         "tier_label": "中長期"
       }
     },
@@ -2738,9 +2808,16 @@
     },
     "6719.TW": {
       "short": null,
-      "mid": null,
+      "mid": {
+        "breakout_price": 165.75,
+        "anchor1_date": "2026-12-04",
+        "anchor2_date": "2026-12-14",
+        "anchor1_high": 174.0,
+        "anchor2_high": 168.5,
+        "tier_label": "中短期"
+      },
       "long": {
-        "breakout_price": 167.38,
+        "breakout_price": 166.56,
         "anchor1_date": "2026-10-29",
         "anchor2_date": "2026-12-04",
         "anchor1_high": 195.5,
@@ -2751,7 +2828,7 @@
     "6770.TW": {
       "short": null,
       "mid": {
-        "breakout_price": 48.6,
+        "breakout_price": 47.58,
         "anchor1_date": "2026-12-04",
         "anchor2_date": "2026-12-10",
         "anchor1_high": 56.8,
@@ -2759,7 +2836,7 @@
         "tier_label": "中短期"
       },
       "long": {
-        "breakout_price": 51.82,
+        "breakout_price": 51.19,
         "anchor1_date": "2026-10-29",
         "anchor2_date": "2026-12-04",
         "anchor1_high": 73.0,
@@ -2794,7 +2871,7 @@
     "8028.TW": {
       "short": null,
       "mid": {
-        "breakout_price": 144.5,
+        "breakout_price": 139.75,
         "anchor1_date": "2026-12-04",
         "anchor2_date": "2026-12-10",
         "anchor1_high": 182.5,
@@ -2802,7 +2879,7 @@
         "tier_label": "中短期"
       },
       "long": {
-        "breakout_price": 157.59,
+        "breakout_price": 154.47,
         "anchor1_date": "2026-10-14",
         "anchor2_date": "2026-12-04",
         "anchor1_high": 291.5,
@@ -2813,7 +2890,7 @@
     "8039.TW": {
       "short": null,
       "mid": {
-        "breakout_price": 131.5,
+        "breakout_price": 125.75,
         "anchor1_date": "2026-12-04",
         "anchor2_date": "2026-12-10",
         "anchor1_high": 177.5,
@@ -2821,7 +2898,7 @@
         "tier_label": "中短期"
       },
       "long": {
-        "breakout_price": 138.53,
+        "breakout_price": 133.66,
         "anchor1_date": "2026-10-20",
         "anchor2_date": "2026-12-04",
         "anchor1_high": 328.5,
@@ -2856,7 +2933,7 @@
     "8046.TW": {
       "short": null,
       "mid": {
-        "breakout_price": 545.0,
+        "breakout_price": 511.25,
         "anchor1_date": "2026-12-04",
         "anchor2_date": "2026-12-10",
         "anchor1_high": 815.0,
@@ -2864,7 +2941,7 @@
         "tier_label": "中短期"
       },
       "long": {
-        "breakout_price": 650.71,
+        "breakout_price": 630.18,
         "anchor1_date": "2026-10-27",
         "anchor2_date": "2026-12-04",
         "anchor1_high": 1390.0,
@@ -2895,7 +2972,7 @@
       "short": null,
       "mid": null,
       "long": {
-        "breakout_price": 47.53,
+        "breakout_price": 47.38,
         "anchor1_date": "2026-10-14",
         "anchor2_date": "2026-12-10",
         "anchor1_high": 53.7,
@@ -2918,19 +2995,26 @@
     "8213.TW": {
       "short": null,
       "mid": {
-        "breakout_price": 34.7,
+        "breakout_price": 33.88,
         "anchor1_date": "2026-12-04",
         "anchor2_date": "2026-12-10",
         "anchor1_high": 41.3,
         "anchor2_high": 38.0,
         "tier_label": "中短期"
       },
-      "long": null
+      "long": {
+        "breakout_price": 39.75,
+        "anchor1_date": "2026-11-12",
+        "anchor2_date": "2026-12-02",
+        "anchor1_high": 46.0,
+        "anchor2_high": 42.5,
+        "tier_label": "中長期"
+      }
     },
     "8261.TW": {
       "short": null,
       "mid": {
-        "breakout_price": 94.5,
+        "breakout_price": 91.88,
         "anchor1_date": "2026-12-04",
         "anchor2_date": "2026-12-10",
         "anchor1_high": 115.5,
@@ -2938,7 +3022,7 @@
         "tier_label": "中短期"
       },
       "long": {
-        "breakout_price": 97.7,
+        "breakout_price": 95.48,
         "anchor1_date": "2026-10-06",
         "anchor2_date": "2026-12-04",
         "anchor1_high": 204.5,
@@ -2949,7 +3033,7 @@
     "8271.TW": {
       "short": null,
       "mid": {
-        "breakout_price": 140.5,
+        "breakout_price": 138.5,
         "anchor1_date": "2026-12-02",
         "anchor2_date": "2026-12-10",
         "anchor1_high": 160.5,
@@ -2957,7 +3041,7 @@
         "tier_label": "中短期"
       },
       "long": {
-        "breakout_price": 146.33,
+        "breakout_price": 144.92,
         "anchor1_date": "2026-10-29",
         "anchor2_date": "2026-12-02",
         "anchor1_high": 194.5,
@@ -2988,10 +3072,10 @@
       "short": null,
       "mid": null,
       "long": {
-        "breakout_price": 66.04,
-        "anchor1_date": "2026-09-07",
+        "breakout_price": 66.06,
+        "anchor1_date": "2026-09-08",
         "anchor2_date": "2026-12-10",
-        "anchor1_high": 88.8,
+        "anchor1_high": 84.0,
         "anchor2_high": 67.4,
         "tier_label": "中長期"
       }
@@ -3000,11 +3084,11 @@
       "short": null,
       "mid": null,
       "long": {
-        "breakout_price": 1611.43,
-        "anchor1_date": "2026-10-13",
-        "anchor2_date": "2026-10-22",
-        "anchor1_high": 1800.0,
-        "anchor2_high": 1770.0,
+        "breakout_price": 1254.29,
+        "anchor1_date": "2026-10-22",
+        "anchor2_date": "2026-12-14",
+        "anchor1_high": 1770.0,
+        "anchor2_high": 1295.0,
         "tier_label": "中長期"
       }
     }
